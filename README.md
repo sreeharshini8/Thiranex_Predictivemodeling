@@ -37,7 +37,7 @@ The dataset contains various features related to cars such as:
 ---
 
 ## 🛠️ Technologies Used
-- Python 🐍  
+- Python
 - Pandas & NumPy  
 - Matplotlib & Seaborn  
 - Scikit-learn  
